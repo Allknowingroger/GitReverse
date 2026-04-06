@@ -1,0 +1,5 @@
+{
+  "name": "GitReverse",
+  "description": "Reverse engineer any GitHub repository into its original prompt.",
+  "requestFramePermissions": []
+}
